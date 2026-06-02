@@ -5,6 +5,7 @@ I found myself writing reporting for CWEs found in Static Application Security T
 ## Supported Categories
 
 You can classify CWEs for:
+ - OWASP Top Ten 2025
  - OWASP Top Ten 2021
  - OWASP Top Ten 2017
  - OWASP Top Ten 2013
